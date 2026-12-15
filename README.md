@@ -19,14 +19,6 @@
 <table align="center">
   <tr>
     <td align="center" width="160">
-      <a href="https://www.radiusapp.tech/">
-        <img src="https://drive.google.com/uc?export=view&id=1tKFu7R4WiTwaxgVKoidDVUhsUJqlXRiA"
-             width="65" height="65" alt="Radius App"/>
-        <br/><br/>
-        <b>Radius App</b>
-      </a>
-    </td>
-    <td align="center" width="160">
       <a href="https://helpnearbycso.vercel.app/">
         <img src="https://drive.google.com/uc?export=view&id=1egyAxDXwMyKY8mGugMMtHtXUn675cw4E"
              width="65" height="65" alt="HelpNearby"/>
@@ -48,6 +40,14 @@
              width="65" height="65" alt="FitCoach"/>
         <br/><br/>
         <b>FitCoach</b>
+      </a>
+    </td>
+    <td align="center" width="160">
+      <a href="https://www.radiusapp.tech/">
+        <img src="https://drive.google.com/uc?export=view&id=1_ttOjkGnMPRAX8VhqcWy7bYgKm222-la"
+             width="65" height="65" alt="Radius App"/>
+        <br/><br/>
+        <b>Radius App</b>
       </a>
     </td>
     <td align="center" width="160">
