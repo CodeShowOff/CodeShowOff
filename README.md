@@ -15,53 +15,48 @@
 ---
 
 ## 🔗 App Links
+## 🔗 App Links
 
 <table align="center">
   <tr>
     <td align="center" width="160">
       <a href="https://helpnearbycso.vercel.app/">
-        <img src="https://drive.google.com/uc?export=view&id=1egyAxDXwMyKY8mGugMMtHtXUn675cw4E"
-             width="65" height="65" alt="HelpNearby"/>
+        <img src="https://github.com/user-attachments/assets/8462f23b-5c00-4043-9f32-2331cf005143" width="65" height="65" alt="HelpNearby" />
         <br/><br/>
         <b>HelpNearby</b>
       </a>
     </td>
     <td align="center" width="160">
       <a href="https://argumenta.in/">
-        <img src=<img width="512" height="512" alt="Argumenta" src="https://github.com/user-attachments/assets/a792e56d-3c86-4255-bb5a-f8371e555609" />
-             width="65" height="65" alt="Argumenta"/>
+        <img src="https://github.com/user-attachments/assets/a792e56d-3c86-4255-bb5a-f8371e555609" width="65" height="65" alt="Argumenta" />
         <br/><br/>
         <b>Argumenta</b>
       </a>
     </td>
     <td align="center" width="160">
       <a href="https://fitcoachapp.in/">
-        <img src=<img width="512" height="512" alt="FitCoach" src="https://github.com/user-attachments/assets/dc78593b-018a-489c-b99a-33611eae9fab" />
-             width="65" height="65" alt="FitCoach"/>
+        <img src="https://github.com/user-attachments/assets/dc78593b-018a-489c-b99a-33611eae9fab" width="65" height="65" alt="FitCoach" />
         <br/><br/>
         <b>FitCoach</b>
       </a>
     </td>
     <td align="center" width="160">
       <a href="https://www.radiusapp.tech/">
-        <img src=<img width="480" height="480" alt="Radius" src="https://github.com/user-attachments/assets/088eadc4-aa94-403b-8c4b-4d6daad2a246" />
-             width="65" height="65" alt="Radius App"/>
+        <img src="https://github.com/user-attachments/assets/088eadc4-aa94-403b-8c4b-4d6daad2a246" width="65" height="65" alt="Radius App" />
         <br/><br/>
         <b>Radius App</b>
       </a>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/CodeShowOff/XPENC">
-        <img src=<img width="500" height="500" alt="Xpenc" src="https://github.com/user-attachments/assets/09b3a3d4-0441-4523-8083-bbd292f85d59" />
-             width="65" height="65" alt="Xpenc"/>
+        <img src="https://github.com/user-attachments/assets/09b3a3d4-0441-4523-8083-bbd292f85d59" width="65" height="65" alt="Xpenc" />
         <br/><br/>
         <b>Xpenc</b>
       </a>
     </td>
     <td align="center" width="160">
       <a href="https://github.com/CodeShowOff/RecorderZ">
-        <img src=<img width="1254" height="1254" alt="RecorderZ" src="https://github.com/user-attachments/assets/32aec71c-7658-4cb9-856c-6d2fb5a93a2d" />
-             width="65" height="65" alt="RecorderZ"/>
+        <img src="https://github.com/user-attachments/assets/32aec71c-7658-4cb9-856c-6d2fb5a93a2d" width="65" height="65" alt="RecorderZ" />
         <br/><br/>
         <b>RecorderZ</b>
       </a>
