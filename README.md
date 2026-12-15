@@ -44,7 +44,7 @@
     </td>
     <td align="center" width="160">
       <a href="https://www.radiusapp.tech/">
-        <img src="https://drive.google.com/uc?export=view&id=1_ttOjkGnMPRAX8VhqcWy7bYgKm222-la"
+        <img src="https://drive.google.com/file/d/1_ttOjkGnMPRAX8VhqcWy7bYgKm222-la/view?usp=sharing"
              width="65" height="65" alt="Radius App"/>
         <br/><br/>
         <b>Radius App</b>
