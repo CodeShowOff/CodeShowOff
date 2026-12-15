@@ -44,7 +44,8 @@
     </td>
     <td align="center" width="160">
       <a href="https://www.radiusapp.tech/">
-        <img src="https://drive.google.com/file/d/1_ttOjkGnMPRAX8VhqcWy7bYgKm222-la/view?usp=sharing"
+        <img src="<img width="480" height="480" alt="Radius" src="https://github.com/user-attachments/assets/088eadc4-aa94-403b-8c4b-4d6daad2a246" />
+"
              width="65" height="65" alt="Radius App"/>
         <br/><br/>
         <b>Radius App</b>
@@ -60,7 +61,8 @@
     </td>
     <td align="center" width="160">
       <a href="https://github.com/CodeShowOff/RecorderZ">
-        <img src="https://drive.google.com/uc?export=view&id=1cYYI767_wACYj9SFPJO7WzPUIK1Yj498"
+        <img src="<img width="1254" height="1254" alt="RecorderZ" src="https://github.com/user-attachments/assets/32aec71c-7658-4cb9-856c-6d2fb5a93a2d" />
+"
              width="65" height="65" alt="RecorderZ"/>
         <br/><br/>
         <b>RecorderZ</b>
